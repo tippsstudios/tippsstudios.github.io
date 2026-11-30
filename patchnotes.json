@@ -1,7 +1,7 @@
 {
   "latest": {
-    "code": 155,
-    "version": "0.1.155"
+    "code": 157,
+    "version": "0.1.157"
   },
   "required": 155,
   "latestIos": {
@@ -10,6 +10,90 @@
   },
   "requiredIos": 155,
   "notes": [
+    {
+      "code": 157,
+      "version": "0.1.157",
+      "date": "Nov 29, 2026",
+      "changes": [
+        "RATE US: a new button in Settings opens the game's store page. Now and then, after a good race, the store may also ask you to rate Garage Rush",
+        "Fix: landing hard on all four wheels no longer starts the engine smoking. Landing on your wheels never damages the car",
+        "Fix: after a first finish the coins summary fits inside its box again"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "EVALUEAZĂ-NE: un buton nou în Setări deschide pagina jocului din magazin. Din când în când, după o cursă bună, magazinul te poate ruga să evaluezi Garage Rush",
+            "Remediere: o aterizare grea pe toate cele patru roți nu mai face motorul să fumege. Aterizarea pe roți nu strică niciodată mașina",
+            "Remediere: după prima terminare a unei etape, rezumatul monedelor încape din nou în chenar"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "VALÓRANOS: un nuevo botón en Ajustes abre la página del juego en la tienda. De vez en cuando, después de una buena carrera, la tienda también puede pedirte que valores Garage Rush",
+            "Corrección: aterrizar fuerte sobre las cuatro ruedas ya no hace que el motor eche humo. Aterrizar sobre las ruedas nunca daña el coche",
+            "Corrección: tras terminar una etapa por primera vez, el resumen de monedas vuelve a caber en su recuadro"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "AVALIE-NOS: um novo botão nas Configurações abre a página do jogo na loja. De vez em quando, depois de uma boa corrida, a loja também pode pedir que você avalie Garage Rush",
+            "Correção: pousar com força sobre as quatro rodas não faz mais o motor soltar fumaça. Pousar sobre as rodas nunca danifica o carro",
+            "Correção: depois de terminar uma fase pela primeira vez, o resumo das moedas volta a caber no quadro"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "BEWERTEN: Ein neuer Knopf in den Einstellungen öffnet die Seite des Spiels im Store. Ab und zu, nach einem guten Rennen, kann dich der Store auch bitten, Garage Rush zu bewerten",
+            "Fehlerbehebung: Eine harte Landung auf allen vier Rädern lässt den Motor nicht mehr qualmen. Eine Landung auf den Rädern beschädigt das Auto nie",
+            "Fehlerbehebung: Nach dem ersten Abschluss einer Etappe passt die Münzübersicht wieder in ihren Rahmen"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "NOTEZ-NOUS : un nouveau bouton dans les Paramètres ouvre la page du jeu dans la boutique. De temps en temps, après une bonne course, la boutique peut aussi vous demander de noter Garage Rush",
+            "Correction : un atterrissage brutal sur les quatre roues ne fait plus fumer le moteur. Atterrir sur ses roues n'abîme jamais la voiture",
+            "Correction : après une première arrivée, le récapitulatif des pièces tient de nouveau dans son cadre"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "VALUTACI: un nuovo pulsante nelle Impostazioni apre la pagina del gioco nello store. Ogni tanto, dopo una bella gara, lo store può anche chiederti di valutare Garage Rush",
+            "Correzione: un atterraggio duro su tutte e quattro le ruote non fa più fumare il motore. Atterrare sulle ruote non danneggia mai l'auto",
+            "Correzione: dopo il primo arrivo il riepilogo delle monete torna a stare nel suo riquadro"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "評価する：設定に新しいボタンを追加。ストアのゲームページを開きます。良いレースの後、ストアからGarage Rushの評価をお願いされることもあります",
+            "修正：4輪すべてで強く着地しても、エンジンから煙が出なくなりました。タイヤで着地すれば車が壊れることはありません",
+            "修正：初めてゴールした後のコインの内訳が枠内に収まるようになりました"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "평가하기: 설정에 새 버튼이 생겨 스토어의 게임 페이지를 엽니다. 좋은 레이스 후에는 가끔 스토어에서 Garage Rush 평가를 요청할 수도 있습니다",
+            "수정: 네 바퀴로 세게 착지해도 더 이상 엔진에서 연기가 나지 않습니다. 바퀴로 착지하면 차가 절대 손상되지 않습니다",
+            "수정: 처음 완주한 후 코인 요약이 다시 상자 안에 들어가요"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "給我們評分：設定中新增按鈕，可開啟遊戲的商店頁面。偶爾在一場精彩的比賽後，商店也可能請你為 Garage Rush 評分",
+            "修正：四輪重重落地不會再讓引擎冒煙。用輪胎落地永遠不會損壞車子",
+            "修正：首次完成關卡後，金幣明細會再次完整顯示在框內"
+          ]
+        }
+      ]
+    },
     {
       "code": 155,
       "version": "0.1.155",
