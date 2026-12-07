@@ -1,7 +1,7 @@
 {
   "latest": {
-    "code": 157,
-    "version": "0.1.157"
+    "code": 158,
+    "version": "0.1.158"
   },
   "required": 155,
   "latestIos": {
@@ -10,6 +10,100 @@
   },
   "requiredIos": 155,
   "notes": [
+    {
+      "code": 158,
+      "version": "0.1.158",
+      "date": "Dec 7, 2026",
+      "changes": [
+        "NEW: CLIMB. Build your own way up a tall tower with ramps, trampolines, air vents, lifts and platforms. Tap RACE, then CLIMB. It opens once you finish Stage 5",
+        "CLIMB: every ledge you reach adds 5% to your Daily Delivery, up to double",
+        "Every car is now a 4x4: both wheels pull, for more grip on ramps, ledges and mud. The Gearbox now gives acceleration only",
+        "Settings: UNITS shows every distance in metres or feet"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "NOU: URCARE. Construiește-ți singur drumul în sus pe un turn înalt, cu rampe, trambuline, ventilatoare, lifturi și podețe. Apasă CURSĂ, apoi URCARE. Se deschide după ce termini Etapa 5",
+            "URCARE: fiecare platformă la care ajungi adaugă 5% la Livrarea zilnică, până la dublu",
+            "Acum fiecare mașină e 4x4: trag ambele roți, pentru mai multă aderență pe rampe, praguri și noroi. Cutia de viteze dă acum doar accelerație",
+            "SETĂRI: UNITĂȚI arată fiecare distanță în metri sau picioare"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "NUEVO: ESCALADA. Construye tu propio camino hasta lo alto de una torre con rampas, trampolines, ventiladores, elevadores y plataformas. Toca CORRER y luego ESCALADA. Se abre al terminar la Etapa 5",
+            "ESCALADA: cada cornisa que alcanzas suma un 5% a tu Entrega Diaria, hasta el doble",
+            "Ahora todos los coches son 4x4: tiran las dos ruedas, con más agarre en rampas, escalones y barro. La caja de cambios ahora solo da aceleración",
+            "OPCIONES: UNIDADES muestra cada distancia en metros o pies"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "NOVO: ESCALADA. Construa seu próprio caminho até o alto de uma torre com rampas, trampolins, ventiladores, elevadores e pranchas. Toque em CORRER e depois em ESCALADA. Abre quando você termina a Etapa 5",
+            "ESCALADA: cada plataforma alcançada soma 5% à sua Entrega Diária, até o dobro",
+            "Agora todo carro é 4x4: as duas rodas puxam, com mais aderência em rampas, degraus e lama. O câmbio agora só dá aceleração",
+            "OPÇÕES: UNIDADES mostra cada distância em metros ou pés"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "NEU: KLETTERN. Bau dir deinen Weg einen hohen Turm hinauf, mit Rampen, Trampolinen, Lüftern, Aufzügen und Plattformen. Tippe auf RENNEN, dann KLETTERN. Frei nach Etappe 5",
+            "KLETTERN: Jeder erreichte Vorsprung bringt 5 % mehr auf deine Tageslieferung, bis zum Doppelten",
+            "Jedes Auto ist jetzt ein 4x4: Beide Räder ziehen, für mehr Grip auf Rampen, Kanten und Schlamm. Das Getriebe bringt jetzt nur noch Beschleunigung",
+            "OPTIONEN: EINHEITEN zeigt jede Strecke in Metern oder Fuß"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "NOUVEAU : ESCALADE. Construis ta route jusqu'en haut d'une tour avec rampes, trampolines, souffleries, élévateurs et plateformes. Touche COURIR, puis ESCALADE. Dès l'Étape 5 finie",
+            "ESCALADE : chaque corniche atteinte ajoute 5 % à ta Livraison du jour, jusqu'au double",
+            "Toutes les voitures sont des 4x4 : les deux roues tirent, pour plus d'adhérence sur rampes, marches et boue. La boîte ne donne plus que l'accélération",
+            "PARAMÈTRES : UNITÉS affiche chaque distance en mètres ou en pieds"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "NOVITÀ: SCALATA. Costruisci la tua strada fino in cima a un'alta torre con rampe, trampolini, ventole, ascensori e piattaforme. Tocca CORRI, poi SCALATA. Si sblocca dopo aver finito la Tappa 5",
+            "SCALATA: ogni sporgenza raggiunta aggiunge il 5% alla Consegna giornaliera, fino al doppio",
+            "Ora ogni auto è una 4x4: tirano entrambe le ruote, per più aderenza su rampe, gradini e fango. Il cambio ora dà solo accelerazione",
+            "IMPOSTAZIONI: UNITÀ mostra ogni distanza in metri o piedi"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "新モード：クライム。ランプ、トランポリン、送風機、リフト、鋼板で、高い塔を登る道を自分で作ろう。レース→クライムをタップ。ステージ5クリアで解放",
+            "クライム：足場に着くたびにデイリー配達が5%アップ、最大2倍",
+            "全車が4WDに：前後の車輪が駆動し、ランプや段差、泥でのグリップがアップ。ギアは加速だけを上げるようになりました",
+            "設定：単位ですべての距離をメートルかフィートで表示"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "새 모드: 클라임. 경사로, 트램펄린, 송풍기, 리프트, 플랫폼으로 높은 탑을 오르는 길을 직접 만들어요. 레이스를 누른 뒤 클라임을 누르세요. 스테이지 5를 끝내면 열려요",
+            "클라임: 턱에 닿을 때마다 일일 배송이 5% 늘어나요. 최대 두 배까지",
+            "이제 모든 차가 4x4예요: 두 바퀴가 함께 끌어서 경사로, 턱, 진흙에서 접지력이 더 좋아요. 변속기는 이제 가속만 올려요",
+            "설정: 단위에서 모든 거리를 미터 또는 피트로 보여줘요"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "新模式：攀登。用坡道、彈跳床、鼓風機、升降台和鋼板，自己搭出一條路爬上高塔。點「比賽」，再點「攀登」。完成第 5 關即可解鎖",
+            "攀登：每到達一個平台，每日補給增加 5%，最多翻倍",
+            "所有車輛現在都是四驅：前後輪一起出力，在坡道、台階和泥地上抓地力更好。變速箱現在只提升加速",
+            "設定：「單位」可用公尺或英尺顯示所有距離"
+          ]
+        }
+      ]
+    },
     {
       "code": 157,
       "version": "0.1.157",
