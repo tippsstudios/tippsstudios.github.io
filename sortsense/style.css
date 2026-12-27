@@ -81,6 +81,15 @@ b, strong { color: var(--text); }
   border: 1px solid var(--pink); border-radius: 16px; padding: 18px 20px; margin-top: 18px; box-shadow: 0 0 20px rgba(255, 61, 203, 0.14); }
 .cta p { margin: 0; color: var(--text); }
 
+/* What's new */
+#notes .card + .card { margin-top: 12px; }
+#notes h3, #notes summary { color: var(--gold); font-size: 18px; font-weight: bold; }
+#notes summary { cursor: pointer; }
+#notes .date { color: var(--muted); font-size: 14px; font-weight: normal; margin-left: 6px; }
+#notes .tag { background: rgba(63, 224, 255, 0.16); border: 1px solid var(--edge); border-radius: 999px; padding: 1px 10px; font-size: 12px; color: var(--cyan); margin-left: 6px; }
+.changes { margin: 8px 0 0; padding-left: 22px; }
+.changes li { margin: 5px 0; color: var(--muted); }
+
 /* Guide and policy pages */
 .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
 .toc a { display: inline-block; background: var(--glass); border: 1px solid var(--edge); border-radius: 999px; padding: 5px 12px; font-size: 14px; text-decoration: none; }

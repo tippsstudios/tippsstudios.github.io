@@ -16,6 +16,7 @@
   <div class="in">
     <a class="brand" href="index.html"><img src="img/icon_192.png" alt="Sort Sense"><span>Sort Sense</span></a>
     <a href="index.html" aria-current="page">Home</a>
+    <a href="#news">What's new</a>
     <a href="guide.html">Puzzle guide</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
@@ -113,6 +114,13 @@
     </div>
   </section>
 
+  <section id="news">
+    <h2>What's new</h2>
+    <div id="notes">
+      <div class="card"><p>The first version of Sort Sense is on its way to Google Play. Every update will be listed here, and in the game: open Settings and tap the version.</p></div>
+    </div>
+  </section>
+
   <footer>
     <p>Sort Sense is made by Tipps Studios.</p>
     <p><a href="guide.html">Puzzle guide</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="privacy.html#delete">Delete my data</a></p>
@@ -120,5 +128,31 @@
     <p>© 2026 Tipps Studios</p>
   </footer>
 </main>
+
+<script>
+  // The versions come from patchnotes.json, the same file the game reads for its UPDATE button, so this page shows each
+  // new version as soon as it is published (Sort Sense: Tools/publish_notes.py)
+  function esc(text) {
+    return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function changes(list) {
+    return '<ul class="changes">' + list.map(c => "<li>" + esc(c) + "</li>").join("") + "</ul>";
+  }
+  fetch("patchnotes.json", { cache: "no-store" })
+    .then(r => r.json())
+    .then(data => {
+      const code = data.latest ? data.latest.code : 0;
+      const notes = (data.notes || []).filter(n => n.code <= code);
+      const latest = notes[0];
+      if (!latest) return;
+      let html = '<div class="card latest"><h3>Version ' + esc(latest.version) + ' <span class="date">' + esc(latest.date)
+        + '</span> <span class="tag">LATEST</span></h3>' + changes(latest.changes) + "</div>";
+      for (const n of notes.slice(1))
+        html += '<details class="card"><summary>Version ' + esc(n.version) + ' <span class="date">' + esc(n.date) + "</span></summary>"
+          + changes(n.changes) + "</details>";
+      document.getElementById("notes").innerHTML = html;
+    })
+    .catch(() => {});
+</script>
 </body>
 </html>
