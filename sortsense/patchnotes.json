@@ -1,8 +1,123 @@
 {
   "latest": {
-    "code": 0,
-    "version": ""
+    "code": 1,
+    "version": "0.0.1"
   },
   "required": 0,
-  "notes": []
+  "notes": [
+    {
+      "code": 1,
+      "version": "0.0.1",
+      "date": "Dec 27, 2026",
+      "changes": [
+        "Spin the wheel and play the puzzle it picks: sort, slide, connect or work it out",
+        "24 kinds of puzzles: you start with 4, and a new one joins every 3 wins",
+        "Every puzzle has its own levels, from Easy to Hard",
+        "DAILY CHALLENGE: three new puzzles every day, with bonus stars for all three",
+        "LEADERBOARDS: collect stars and see how you rank",
+        "New to a puzzle? The PUZZLE GUIDE teaches it step by step"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "Învârte roata și joacă puzzle-ul ales: sortează, glisează, conectează sau dezleagă misterul",
+            "24 de feluri de puzzle-uri: începi cu 4, iar la fiecare 3 victorii apare unul nou",
+            "Fiecare puzzle are nivelurile lui, de la Ușor la Greu",
+            "PROVOCAREA ZILEI: trei puzzle-uri noi în fiecare zi, cu stele bonus pentru toate trei",
+            "CLASAMENTE: strânge stele și vezi pe ce loc ești",
+            "Nu știi un puzzle? GHID PUZZLE te învață pas cu pas"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "Gira la ruleta y juega el puzle que te toque: ordena, desliza, conecta o deduce",
+            "24 tipos de puzles: empiezas con 4 y cada 3 victorias se suma uno nuevo",
+            "Cada puzle tiene sus propios niveles, de Fácil a Difícil",
+            "RETO DIARIO: tres puzles nuevos cada día, con estrellas extra por los tres",
+            "CLASIFICACIONES: reúne estrellas y mira en qué puesto estás",
+            "¿No conoces un puzle? La GUÍA DE PUZLES te lo enseña paso a paso"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "Gire a roleta e jogue o puzzle que sair: organize, deslize, conecte ou deduza",
+            "24 tipos de puzzles: você começa com 4, e a cada 3 vitórias entra um novo",
+            "Cada puzzle tem seus próprios níveis, do Fácil ao Difícil",
+            "DESAFIO DIÁRIO: três puzzles novos todo dia, com estrelas bônus pelos três",
+            "RANKINGS: junte estrelas e veja sua posição",
+            "Não conhece um puzzle? O GUIA DE PUZZLES ensina passo a passo"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "Dreh das Rad und spiel das Rätsel, das es auswählt: sortieren, schieben, verbinden oder knobeln",
+            "24 Rätselarten: Du startest mit 4, und alle 3 Siege kommt eine neue dazu",
+            "Jedes Rätsel hat eigene Level, von Leicht bis Schwer",
+            "TAGES-CHALLENGE: jeden Tag drei neue Rätsel, mit Bonussternen für alle drei",
+            "BESTENLISTEN: Sammle Sterne und sieh, auf welchem Platz du stehst",
+            "Ein Rätsel ist neu für dich? Die RÄTSELHILFE erklärt es Schritt für Schritt"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "Tourne la roue et joue au puzzle choisi : trie, fais glisser, relie ou déduis",
+            "24 types de puzzles : tu commences avec 4, et un nouveau arrive toutes les 3 victoires",
+            "Chaque puzzle a ses propres niveaux, de Facile à Difficile",
+            "DÉFI DU JOUR : trois nouveaux puzzles chaque jour, avec des étoiles bonus pour les trois",
+            "CLASSEMENTS : gagne des étoiles et découvre ta place",
+            "Tu découvres un puzzle ? Le GUIDE DES PUZZLES te l'apprend pas à pas"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "Gira la ruota e gioca al puzzle che esce: ordina, fai scorrere, collega o ragiona",
+            "24 tipi di puzzle: inizi con 4 e ogni 3 vittorie se ne aggiunge uno nuovo",
+            "Ogni puzzle ha i suoi livelli, da Facile a Difficile",
+            "SFIDA DEL GIORNO: tre nuovi puzzle ogni giorno, con stelle bonus per tutti e tre",
+            "CLASSIFICHE: raccogli stelle e scopri la tua posizione",
+            "Non conosci un puzzle? La GUIDA AI PUZZLE te lo insegna passo passo"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "ルーレットを回して、選ばれたパズルに挑戦。並べる、動かす、つなぐ、推理する",
+            "パズルは全24種類。最初は4種類で、3勝するごとに新しいパズルが加わります",
+            "どのパズルにも「かんたん」から「むずかしい」まで専用のレベルがあります",
+            "デイリーチャレンジ：毎日3つの新しいパズル。3つ全部でボーナスの星",
+            "ランキング：星を集めて順位をチェック",
+            "初めてのパズルも、「パズルガイド」で手順どおりに学べます"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "돌림판을 돌려 나온 퍼즐을 풀어 보세요. 정리하고, 밀고, 연결하고, 추리해요",
+            "퍼즐은 모두 24가지. 4가지로 시작하고, 3번 이길 때마다 새 퍼즐이 추가돼요",
+            "퍼즐마다 쉬움부터 어려움까지 레벨이 따로 있어요",
+            "일일 도전: 매일 새 퍼즐 3개, 모두 끝내면 보너스 별",
+            "순위표: 별을 모으고 내 순위를 확인하세요",
+            "처음 보는 퍼즐인가요? 퍼즐 가이드가 차근차근 알려 줘요"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "轉動轉盤，玩它選中的謎題：分類、滑動、連接或推理",
+            "共 24 種謎題：一開始有 4 種，每贏 3 次就加入一種新的",
+            "每種謎題都有自己的關卡，從簡單到困難",
+            "每日挑戰：每天三個新謎題，全部完成有額外星星",
+            "排行榜：收集星星，看看你排第幾",
+            "沒玩過某種謎題？「謎題指南」會一步步教你"
+          ]
+        }
+      ]
+    }
+  ]
 }
