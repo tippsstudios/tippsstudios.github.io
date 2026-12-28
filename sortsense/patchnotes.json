@@ -1,10 +1,74 @@
 {
   "latest": {
-    "code": 1,
-    "version": "0.0.1"
+    "code": 2,
+    "version": "0.0.2"
   },
   "required": 0,
   "notes": [
+    {
+      "code": 2,
+      "version": "0.0.2",
+      "date": "Dec 28, 2026",
+      "changes": [
+        "The win screen now has an X: tap it to go back to the menu"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "Ecranul de victorie are acum un X: atinge-l ca să te întorci la meniu"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "La pantalla de victoria ahora tiene una X: tócala para volver al menú"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "A tela de vitória agora tem um X: toque nele para voltar ao menu"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "Der Siegbildschirm hat jetzt ein X: Tippe darauf, um zum Menü zurückzukehren"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "L'écran de victoire a maintenant un X : touche-le pour revenir au menu"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "La schermata di vittoria ora ha una X: toccala per tornare al menu"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "クリア画面に「X」が付きました。タップするとメニューに戻ります"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "클리어 화면에 X 버튼이 생겼어요. 누르면 메뉴로 돌아가요"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "過關畫面新增了「X」：點一下就能回到選單"
+          ]
+        }
+      ]
+    },
     {
       "code": 1,
       "version": "0.0.1",
