@@ -1,10 +1,124 @@
 {
   "latest": {
-    "code": 2,
-    "version": "0.0.2"
+    "code": 3,
+    "version": "0.0.3"
   },
   "required": 0,
   "notes": [
+    {
+      "code": 3,
+      "version": "0.0.3",
+      "date": "Dec 29, 2026",
+      "changes": [
+        "New levels in every puzzle: each one is harder than the last, and no board comes twice",
+        "One path of levels for each puzzle instead of Easy, Medium and Hard",
+        "Everyone starts again from level 1 with the new levels, on fresh leaderboards",
+        "Clearer leaderboards: GLOBAL for all your stars, PUZZLES for the level everyone is at",
+        "Tower View is easier to understand: tap an edge number to see the towers from the side",
+        "Fewer ads between levels"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "Niveluri noi în fiecare puzzle: fiecare e mai greu decât precedentul și nicio tablă nu se repetă",
+            "Un singur drum de niveluri pentru fiecare puzzle, în loc de Ușor, Mediu și Greu",
+            "Toată lumea începe din nou de la nivelul 1, cu clasamente noi",
+            "Clasamente mai clare: GLOBAL pentru toate stelele tale, PUZZLE-URI pentru nivelul fiecăruia",
+            "Zgârie-nori e mai ușor de înțeles: atinge un număr de pe margine ca să vezi turnurile din lateral",
+            "Mai puține reclame între niveluri"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "Niveles nuevos en cada puzle: cada uno es más difícil que el anterior y ningún tablero se repite",
+            "Un solo camino de niveles por puzle en vez de Fácil, Medio y Difícil",
+            "Todos empiezan de nuevo en el nivel 1, con clasificaciones nuevas",
+            "Clasificaciones más claras: GLOBAL para todas tus estrellas, PUZLES para el nivel de cada jugador",
+            "Rascacielos se entiende mejor: toca un número del borde para ver las torres de lado",
+            "Menos anuncios entre niveles"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "Níveis novos em cada quebra-cabeça: cada um é mais difícil que o anterior e nenhum tabuleiro se repete",
+            "Um só caminho de níveis por quebra-cabeça em vez de Fácil, Médio e Difícil",
+            "Todos recomeçam no nível 1, com classificações novas",
+            "Classificações mais claras: GLOBAL para todas as suas estrelas e outra com o nível de cada jogador",
+            "Arranha-céus ficou mais fácil de entender: toque num número da borda para ver as torres de lado",
+            "Menos anúncios entre os níveis"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "Neue Level in jedem Rätsel: jedes ist schwerer als das davor, und kein Brett kommt zweimal",
+            "Ein Weg mit Leveln pro Rätsel statt Leicht, Mittel und Schwer",
+            "Alle starten neu bei Level 1, mit frischen Bestenlisten",
+            "Klarere Bestenlisten: GLOBAL für alle deine Sterne, RÄTSEL für das Level von jedem",
+            "Turmblick ist leichter zu verstehen: Tippe eine Zahl am Rand an, um die Türme von der Seite zu sehen",
+            "Weniger Werbung zwischen den Leveln"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "Nouveaux niveaux dans chaque puzzle : chacun est plus dur que le précédent et aucune grille ne revient",
+            "Un seul parcours de niveaux par puzzle au lieu de Facile, Moyen et Difficile",
+            "Tout le monde repart du niveau 1, avec de nouveaux classements",
+            "Classements plus clairs : MONDIAL pour toutes tes étoiles, PUZZLES pour le niveau de chacun",
+            "Gratte-ciel est plus facile à comprendre : touche un nombre du bord pour voir les tours de côté",
+            "Moins de pubs entre les niveaux"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "Nuovi livelli in ogni puzzle: ognuno è più difficile del precedente e nessuno schema si ripete",
+            "Un solo percorso di livelli per puzzle invece di Facile, Medio e Difficile",
+            "Tutti ripartono dal livello 1, con classifiche nuove",
+            "Classifiche più chiare: GLOBALE per tutte le tue stelle, PUZZLE per il livello di ognuno",
+            "Grattacieli è più facile da capire: tocca un numero sul bordo per vedere le torri di lato",
+            "Meno pubblicità tra i livelli"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "すべてのパズルに新レベル：進むほど難しくなり、同じ盤面は二度と出ません",
+            "「かんたん・ふつう・むずかしい」をやめ、パズルごとに1本のレベルの道に",
+            "全員がレベル1から再スタート。ランキングも新しくなりました",
+            "ランキングが見やすく：「総合」は星の合計、「パズル」はみんなの現在のレベル",
+            "「見えるタワー」がわかりやすく：ふちの数字をタップするとタワーを横から見られます",
+            "レベルの間の広告が減りました"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "모든 퍼즐에 새 레벨: 갈수록 더 어려워지고 같은 판은 두 번 나오지 않아요",
+            "쉬움, 보통, 어려움 대신 퍼즐마다 하나의 레벨 길",
+            "모두 레벨 1부터 새로 시작하고 순위표도 새로워졌어요",
+            "더 보기 쉬운 순위표: 전체는 별 합계, 퍼즐은 모두의 현재 레벨",
+            "탑 보기이(가) 더 쉬워졌어요: 가장자리 숫자를 탭하면 탑을 옆에서 볼 수 있어요",
+            "레벨 사이 광고가 줄었어요"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "每種謎題都有新關卡：一關比一關難，盤面絕不重複",
+            "每種謎題只有一條關卡路線，不再分簡單、中等和困難",
+            "所有人從第 1 關重新開始，排行榜也重新計算",
+            "排行榜更清楚：總排名看星星總數，謎題看每位玩家的關卡",
+            "高塔視野更容易懂了：點邊上的數字，就能從側面看塔",
+            "關卡之間的廣告變少了"
+          ]
+        }
+      ]
+    },
     {
       "code": 2,
       "version": "0.0.2",
