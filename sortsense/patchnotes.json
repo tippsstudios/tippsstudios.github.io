@@ -1,10 +1,134 @@
 {
   "latest": {
-    "code": 3,
-    "version": "0.0.3"
+    "code": 4,
+    "version": "0.0.4"
   },
   "required": 0,
   "notes": [
+    {
+      "code": 4,
+      "version": "0.0.4",
+      "date": "Dec 31, 2026",
+      "changes": [
+        "Notes come first: in Crowns, Hidden Ships and Shade Out one tap is a note, press and hold for your answer. Picture Cross has a FILL / NOTE X switch",
+        "Levels can be lost now: mistakes cost hearts, other puzzles give you a number of moves",
+        "Lost? TRY AGAIN is always free. An ad lets you keep going once, or skip a level after 5 tries",
+        "Get all 3 stars: tap the little squares on a puzzle to see its levels, and play any of them again on a new board",
+        "Only new levels open new puzzles, not the same easy one again and again",
+        "Leaderboards show the first 15 players, and always your own rank",
+        "Fixed: an error with the stars on the win window"
+      ],
+      "tr": [
+        {
+          "lang": "ro",
+          "changes": [
+            "Întâi notițele: la Coroane, Flota ascunsă și Umbrește numere o atingere e o notiță, ții apăsat pentru răspuns. La Desen ascuns poți alege între UMPLE și NOTĂ X",
+            "Acum poți pierde un nivel: greșelile costă inimi, iar alte puzzle-uri îți dau un număr de mutări",
+            "Ai pierdut? ÎNCEARCĂ DIN NOU e mereu gratis. Cu o reclamă poți continua o dată sau poți sări un nivel după 5 încercări",
+            "Ia toate cele 3 stele: atinge pătrățelele de pe un puzzle ca să-i vezi nivelurile și joacă oricare din nou, pe altă tablă",
+            "Doar nivelurile noi deschid puzzle-uri noi, nu același nivel ușor repetat",
+            "Clasamentele arată primii 15 jucători și mereu locul tău",
+            "Reparat: o eroare la stelele din fereastra de victorie"
+          ]
+        },
+        {
+          "lang": "es",
+          "changes": [
+            "Primero las notas: en Coronas, Flota oculta y Sombrea números un toque es una nota y mantener pulsado es tu respuesta. Dibujo oculto tiene un botón RELLENAR / NOTA X",
+            "Ahora se puede perder un nivel: los errores cuestan corazones y otros puzles te dan un número de movimientos",
+            "¿Perdiste? REINTENTAR siempre es gratis. Un anuncio te deja seguir una vez, o saltar un nivel tras 5 intentos",
+            "Consigue las 3 estrellas: toca los cuadritos de un puzle para ver sus niveles y repite cualquiera en otro tablero",
+            "Solo los niveles nuevos abren puzles nuevos, no repetir el mismo fácil una y otra vez",
+            "Las clasificaciones muestran los 15 primeros jugadores y siempre tu puesto",
+            "Arreglado: un error con las estrellas al ganar"
+          ]
+        },
+        {
+          "lang": "pt",
+          "changes": [
+            "Primeiro as anotações: em Coroas, Frota oculta e Sombrear um toque é uma anotação e segurar é sua resposta. Desenho oculto tem um botão PREENCHER / NOTA X",
+            "Agora dá para perder um nível: erros custam corações, e outros puzzles dão um número de movimentos",
+            "Perdeu? TENTAR DE NOVO é sempre grátis. Um anúncio deixa você continuar uma vez, ou pular um nível após 5 tentativas",
+            "Ganhe as 3 estrelas: toque nos quadradinhos de um puzzle para ver os níveis e repita qualquer um em outro tabuleiro",
+            "Só níveis novos abrem puzzles novos, não o mesmo nível fácil várias vezes",
+            "As classificações mostram os 15 primeiros jogadores e sempre a sua posição",
+            "Corrigido: um erro com as estrelas na vitória"
+          ]
+        },
+        {
+          "lang": "de",
+          "changes": [
+            "Notizen zuerst: Bei Kronen, Flottensuche und Abdunkeln ist ein Tipp eine Notiz, Halten ist deine Antwort. Pixelrätsel hat einen Schalter FÜLLEN / NOTIZ X",
+            "Level kann man jetzt verlieren: Fehler kosten Herzen, andere Puzzles geben dir eine Anzahl Züge",
+            "Verloren? NOCHMAL ist immer kostenlos. Mit einer Werbung spielst du einmal weiter oder überspringst ein Level nach 5 Versuchen",
+            "Hol alle 3 Sterne: Tippe auf die kleinen Quadrate eines Puzzles, um seine Level zu sehen, und spiel jedes auf einem neuen Brett nochmal",
+            "Nur neue Level öffnen neue Puzzles, nicht dasselbe leichte immer wieder",
+            "Die Bestenlisten zeigen die ersten 15 Spieler und immer deinen eigenen Platz",
+            "Behoben: ein Fehler bei den Sternen im Siegfenster"
+          ]
+        },
+        {
+          "lang": "fr",
+          "changes": [
+            "Les notes d'abord : dans Couronnes, Bataille navale et Ombrage, toucher une fois est une note, garder le doigt est ta réponse. Logimage a un bouton REMPLIR / NOTE X",
+            "On peut maintenant perdre un niveau : les erreurs coûtent des cœurs, d'autres puzzles te donnent un nombre de coups",
+            "Perdu ? RÉESSAYER est toujours gratuit. Une pub te laisse continuer une fois, ou passer un niveau après 5 essais",
+            "Obtiens les 3 étoiles : touche les petits carrés d'un puzzle pour voir ses niveaux et rejoue-les sur une autre grille",
+            "Seuls les nouveaux niveaux ouvrent de nouveaux puzzles, pas le même niveau facile en boucle",
+            "Les classements montrent les 15 premiers joueurs, et toujours ton rang",
+            "Corrigé : une erreur avec les étoiles de la victoire"
+          ]
+        },
+        {
+          "lang": "it",
+          "changes": [
+            "Prima le note: in Corone, Battaglia navale e Ombreggia un tocco è una nota, tenere premuto è la tua risposta. Crucipixel ha un pulsante RIEMPI / NOTA X",
+            "Ora si può perdere un livello: gli errori costano cuori, altri puzzle ti danno un numero di mosse",
+            "Hai perso? RIPROVA è sempre gratis. Un annuncio ti fa continuare una volta, o saltare un livello dopo 5 tentativi",
+            "Prendi tutte e 3 le stelle: tocca i quadratini di un puzzle per vedere i suoi livelli e rigiocali su un'altra griglia",
+            "Solo i livelli nuovi aprono puzzle nuovi, non lo stesso facile ripetuto",
+            "Le classifiche mostrano i primi 15 giocatori e sempre la tua posizione",
+            "Corretto: un errore con le stelle nella finestra di vittoria"
+          ]
+        },
+        {
+          "lang": "ja",
+          "changes": [
+            "メモが先に：王冠・船さがし・塗りつぶしでは、1回タップがメモ、長押しが答えです。絵ロジックには「塗る / メモX」の切り替えがあります",
+            "レベルに失敗することがあります：ミスをするとハートが減り、ほかのパズルには使える手数があります",
+            "失敗しても「もう一度」はいつでも無料。広告を見ると1回続けられ、5回失敗するとスキップもできます",
+            "星を3つ集めよう：パズルの小さな四角をタップするとレベル一覧が開き、どのレベルも新しい盤面で遊べます",
+            "新しいパズルが開くのは、新しいレベルをクリアしたときだけになりました",
+            "ランキングは上位15人と、いつでも自分の順位を表示",
+            "修正：クリア画面の星のエラー"
+          ]
+        },
+        {
+          "lang": "ko",
+          "changes": [
+            "메모가 먼저: 왕관, 배 찾기, 숫자 가리기에서 한 번 탭하면 메모, 길게 누르면 정답이에요. 그림 로직에는 칠하기 / 메모 X 버튼이 있어요",
+            "이제 레벨에 실패할 수 있어요: 실수하면 하트가 줄고, 다른 퍼즐은 이동 횟수가 정해져 있어요",
+            "실패했나요? 다시 도전은 언제나 무료예요. 광고를 보면 한 번 계속하거나, 5번 실패 후 레벨을 건너뛸 수 있어요",
+            "별 3개를 모으세요: 퍼즐의 작은 네모들을 탭하면 레벨 목록이 열리고, 어떤 레벨이든 새 판으로 다시 할 수 있어요",
+            "새 레벨을 깨야만 새 퍼즐이 열려요. 쉬운 레벨을 반복해도 열리지 않아요",
+            "순위표에 상위 15명과 내 순위가 항상 표시돼요",
+            "수정: 승리 창의 별 오류"
+          ]
+        },
+        {
+          "lang": "zh",
+          "changes": [
+            "先做筆記：在皇冠、尋找船隻和塗黑格子中，點一次是筆記，長按是答案。圖畫邏輯有「塗滿 / 筆記 X」按鈕",
+            "現在關卡會失敗：犯錯會扣愛心，其他謎題有固定的步數",
+            "失敗了？「再試一次」永遠免費。看廣告可以繼續一次，失敗 5 次後也可以跳過關卡",
+            "拿滿 3 顆星：點謎題上的小方格查看所有關卡，每一關都能用新盤面再玩一次",
+            "只有新關卡才會開啟新謎題，重複玩簡單的關卡不算",
+            "排行榜顯示前 15 名玩家，並一直顯示你的名次",
+            "修正：勝利視窗星星的錯誤"
+          ]
+        }
+      ]
+    },
     {
       "code": 3,
       "version": "0.0.3",
