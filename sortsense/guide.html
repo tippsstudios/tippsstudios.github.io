@@ -31,6 +31,7 @@
     <li><a href="#spin">Spin &amp; Play</a></li>
     <li><a href="#paths">Puzzle paths</a></li>
     <li><a href="#stars">Stars</a></li>
+    <li><a href="#losing">Losing a level</a></li>
     <li><a href="#help">Undo, hint, restart</a></li>
     <li><a href="#daily">Daily Challenge</a></li>
     <li><a href="#leaderboards">Leaderboards</a></li>
@@ -92,6 +93,7 @@
     <ul>
       <li>A path has 22 to 40 levels, depending on the puzzle. The home screen shows how far you are.</li>
       <li>Finish a level to open the next one. The wheel and the path share the same levels.</li>
+      <li>Tap the <b>little squares</b> on a puzzle's button to see all its levels and the stars you got on each one. Tap a finished level to play it again.</li>
       <li>After the last level you can keep playing bonus boards.</li>
     </ul>
   </section>
@@ -100,9 +102,26 @@
     <h2>Stars</h2>
     <p>Every solved board earns 1 to 3 stars. Fewer moves, no hints and no mistakes earn more.</p>
     <ul>
-      <li>On most puzzles, finish in close to the best possible number of moves (shown at the top) for 3 stars. Puzzles that don't count moves give 3 stars for solving them.</li>
-      <li>Each hint costs 1 star. Some puzzles have mistakes that cost a star too, like opening a trap in Safe Tiles.</li>
+      <li>On most puzzles, finish in close to the best possible number of moves (shown at the top) for 3 stars. On the other puzzles, solve the level without a mistake for 3 stars.</li>
+      <li>Each hint costs 1 star, and so does each mistake.</li>
       <li>A solved board always gets at least 1 star.</li>
+      <li>Not all 3 stars? Play the level again from the level list. You almost always get a new board that is just as hard, and your stars only go up, never down.</li>
+    </ul>
+  </section>
+
+  <section id="losing">
+    <h2>Losing a level</h2>
+    <p>Every level can be lost. What you have left is shown at the top of the board.</p>
+    <ul>
+      <li><b>Hearts</b>: puzzles with one right answer give you up to 3 hearts, and mistakes cost hearts. Notes, like an X or a circle, are always free.</li>
+      <li>In Crowns, Color Sudoku, Two Tones, Tower View and Shade Out, only an answer that breaks a rule you can see costs a heart. It turns red and goes back. A wrong one that breaks no rule stays: if you get stuck, clear it and try another.</li>
+      <li><b>Moves</b>: the other puzzles give you a number of moves. When they are used up, the level is lost.</li>
+    </ul>
+    <p>Lost? You can choose:</p>
+    <ul>
+      <li><b>TRY AGAIN</b>: always free, as often as you like.</li>
+      <li><b>KEEP GOING</b>: watch a short video for 1 more heart or 5 more moves, once per try.</li>
+      <li><b>SKIP THIS LEVEL</b>: after 5 lost tries, a short video opens the next level. Come back to the skipped one any time.</li>
     </ul>
   </section>
 
@@ -133,8 +152,9 @@
     <h2>Leaderboards</h2>
     <p>Tap the <b>crown</b> to see the leaderboards: <span class="key">GLOBAL</span> and <span class="key">PUZZLES</span>.</p>
     <ul>
-      <li><b>GLOBAL</b> ranks all the stars you have collected, and shows how many puzzles you have solved. Playing a level again doesn't add stars.</li>
+      <li><b>GLOBAL</b> ranks all the stars you have collected, and shows how many puzzles you have solved. Playing a level again adds stars only when you do better than before.</li>
       <li><b>PUZZLES</b> has a leaderboard for each of the 24 puzzles. It shows the level each player is at.</li>
+      <li>You see the first 15 players, and always your own rank, like “Rank 20 of 60”.</li>
       <li>You pick your own leaderboard name: 3 to 16 letters, numbers, _ or -. Each name can be used by only one player, and offensive names are refused. Please don't use your real name.</li>
       <li>See a name that shouldn't be there? Tap it twice to hide it and report it.</li>
     </ul>
@@ -240,7 +260,7 @@
         <div><h3>Crowns</h3><p class="goal">Place crowns so every row, every column and every colored area has exactly one crown.</p></div>
       </div>
       <ul>
-        <li>Tap a square once for a crown, again for an X (a note: “no crown here”), a third time to clear it. Drag across squares to put an X on all of them.</li>
+        <li>Tap a square for an X (a note: “no crown here”). <b>Press and hold</b> a square to place a crown. Tap a marked square to clear it. Drag across squares to put an X on all of them.</li>
         <li>Crowns may never touch each other, not even at a corner.</li>
         <li>There is always exactly one answer, and you can find it without guessing.</li>
       </ul>
@@ -303,7 +323,7 @@
       </div>
       <ul>
         <li>The numbers beside each row and above each column are runs of filled squares, in order: “3 1” means 3 filled squares side by side, a gap, then 1 more.</li>
-        <li>Tap a square to fill it, again for an X (a note: empty), once more to clear it. Drag along a line to do many squares at once.</li>
+        <li>The switch under the board says what a tap does: <b>FILL</b> fills a square, <b>NOTE X</b> marks it as empty. Tap a marked square to clear it. Drag along a line to do many squares at once.</li>
         <li>Between two runs there is always at least one empty square.</li>
       </ul>
       <p class="tip"><b>Tip:</b> Go back and forth between rows and columns: each filled square or X helps you with the lines that cross it.</p>
@@ -413,7 +433,7 @@
       <ul>
         <li>Tap a closed tile to open it. Hold your finger on a tile to put a flag on it: a note that a trap is there.</li>
         <li>A number counts the traps in all 8 tiles around it: the sides and the corners.</li>
-        <li>Opening a trap costs 1 star, and you keep playing. You never need to guess.</li>
+        <li>Opening a trap costs a heart and 1 star. Small boards give you only 1 heart. You never need to guess.</li>
       </ul>
       <p class="tip"><b>Tip:</b> Flags are only notes, but they stop you from opening a trap by mistake.</p>
     </article>
@@ -435,7 +455,7 @@
         <div><h3>Shade Out</h3><p class="goal">Shade squares until no number appears twice in any row or column.</p></div>
       </div>
       <ul>
-        <li>Tap a square to shade it, again to put a circle on it (a note: it stays), once more to clear it.</li>
+        <li>Tap a square to put a circle on it (a note: it stays light). <b>Press and hold</b> a square to shade it. Tap a marked square to clear it.</li>
         <li>Shaded squares can never touch side by side. Touching at a corner is OK.</li>
         <li>All the unshaded squares must stay joined in one piece.</li>
       </ul>
@@ -448,7 +468,7 @@
       </div>
       <ul>
         <li>The numbers beside each row and above each column tell how many ship squares are in that line.</li>
-        <li>Tap a square to mark a ship part, again to mark it as water, once more to clear it.</li>
+        <li>Tap a square to mark it as water (a note). <b>Press and hold</b> a square to mark a ship part. Tap a marked square to clear it.</li>
         <li>Ships are straight lines of squares and never touch each other, not even corner to corner.</li>
       </ul>
       <p class="tip"><b>Tip:</b> Place the biggest ship first: it fits in the fewest places.</p>
